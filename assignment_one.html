@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Assignment One</title>
+    </head>
+    <body>
+        <h1>Department of Software Engineering</h1>
+        <nav>
+            <p>
+            <a href="#About">About</a> |
+            <a href="#Programs">Programs</a> |
+            <a href="#Courses">Courses</a> |
+            <a href="#Media">Media</a> |
+            <a href="#Contact">Contact</a>
+        </p>
+        </nav>
+        <hr>
+        <header id="About">
+            <h2>About the Department</h2>
+            <p>
+                The Department of Software Engineering provides high-quality education and research oportunities in software engineering,artificial intelligence, data science, and networking. We prepare students for modern technological challenges.
+            </p>
+            <img src="mailflow.png" alt="Department Image" width="400">
+            <figcaption>Software Engineering Department Building</figcaption>
+            <details>
+                <summary>More about the Department</summary>
+                <p>
+                    Our department is to foster innovation, critical thinking, and problem solving skills through cuting edge research and industry collaborations. 
+                </p>
+            </details>
+            <hr>
+        </header>
+        <section id="Programs">
+            <h2>Programs Offered</h2>
+            <ol type="1">
+                <li>BSc in Software Engineering</li>
+                <li>MSc in Software Engineering</li>
+                <li>PhD in Software Engineering</li>
+            </ol>
+            <h3>Program Durations</h3>
+            <table border="1">
+                <tr>
+                    <th>Program</th>
+                    <th>Duration</th>
+                </tr>
+                <tr>
+                    <td>BSc</td>
+                    <td>3 years</td>
+                </tr>
+                <tr>
+                    <td>MSc</td>
+                    <td>2 years</td>
+                </tr>
+                <tr>
+                    <td>PhD</td>
+                    <td>3-5 years</td>
+                </tr>
+            </table>
+            <hr>
+            <h3>Enrollment Capacity</h3>
+            <!--green progress bars-->
+            <p>BSc Program: <progress color="green" value="80" max="100"></progress>80%</p>
+            <p>MSc Program: <progress color="green" value="60" max="100"></progress>60%</p>
+            <p>PhD Program: <progress color="green" value="40" max="100"></progress>40%</p>
+            <hr>
+        </section>
+        <section id="Courses">
+            <h2>Key Courses</h2><dl>
+                <dt>Programming Fundamentals</dt>
+                <dd>Introduction to programming concepts and logic building.</dd>
+                <dt>Data Structure</dt>
+                <dd>Study of efficient data organization techniques.</dd>
+                <dt>Database Systems</dt>
+                <dd>Design and management of relational databases.</dd>
+            </dl>
+            <hr>
+        </section>
+        <section id="Media">
+            <h2>Department Media</h2>
+            <p><strong>Introduction Video</strong></p>
+            <video width="360" height="140" controls>
+                <source src="33866.gif.mp4" type="video/mp4">
+            </video>
+            <p><strong>Department Podcast</strong></p>
+            <audio controls>
+                <source src="podcast.mp3" type="audio/mpeg">
+            </audio>
+            <p><strong>Virtual Tour</strong></p>
+            <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/8jH07r6135o?si=ieSndWxmqG-eKZ2C" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            <hr>
+        </section>
+        <section id="Contact">
+            <h2>Contact Us</h2>
+            <form>
+                <label for="fullname">Full Name:</label><br>
+                <input type="text" id="fullname" name="fullname" required><br><br>
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" name="email" required><br><br>
+                <label for="program">Select Program:</label><br>
+                <select id="program" name="program">
+                    <option value="bsc">BSc</option>
+                    <option value="msc">MSc</option>
+                    <option value="phd">PhD</option>
+                </select><br><br>
+                <label for="message">Message:</label><br>
+                <textarea id="message" name="message" rows="4" cols="50"></textarea><br><br>
+                <input type="submit" value="Submit">
+            </form>
+            <hr>
+        </section>
+        <footer>
+            <p>&copy; 2026 Department of Software Engineering.| <a href="mailto:info@sedept.edu">info@sedept.edu</a></p>
+        </footer>
+    </body>
+</html>
